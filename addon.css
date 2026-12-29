@@ -1,0 +1,28 @@
+#login{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:16px;background:#eefaf1;overflow:auto;font-family:'Plus Jakarta Sans',sans-serif;color:#0f2a1a}
+.lbox{width:min(100%,400px);text-align:center;animation:up .6s ease both}
+.lpanel{padding:20px}.lside{display:none}
+.lbox svg{width:190px;height:190px;margin:auto}
+.lbox svg path{fill-opacity:0;stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s ease forwards,fill .8s 1.7s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fill{to{fill-opacity:1}}
+@keyframes up{from{opacity:0;transform:translateY(18px)}}
+.lbox input,.adm input,.adm select,#pres select,#pres input,.xf input{width:100%;border:1px solid #cfe8d6;border-radius:14px;padding:12px 14px;margin:5px 0;background:#fff;color:#0f2a1a;font-size:14px}
+.btn{width:100%;border-radius:99px;padding:12px;margin-top:8px;font-weight:700;background:linear-gradient(90deg,#15803d,#22c55e);color:#fff;transition:transform .15s}
+.btn:active,#app-shell button:active{transform:scale(.96)}
+#gbtn{display:flex;justify-content:center;min-height:44px}
+.tab-content:not(.hidden){animation:up .4s ease both}
+.modal-overlay:not(.hidden)>div{animation:up .3s ease both}
+.sheet{position:fixed;inset:0;z-index:60;background:#0f172a99;display:flex;justify-content:center;align-items:flex-end}
+.sheet>div{width:min(100%,520px);max-height:90vh;overflow:auto;background:#fff;color:#0f172a;border-radius:24px 24px 0 0;padding:18px;animation:up .3s ease both}
+body[data-role=ortu] :is([onclick^="openSantriModal"],[onclick^="openSetoranModal"],[onclick^="openUjian"],[onclick^="openAdabModal"],[onclick^="openInput"],[onclick^="requestDelete"],#btn-tahfidz-primary,#btn-toggle-rapor-editor,form[onsubmit^="handleAddPengumuman"]){display:none!important}
+@media(min-width:1024px){
+  #app-shell{max-width:none!important;width:100vw;height:100dvh!important;max-height:none!important;border:0!important;border-radius:0!important;padding-left:220px}
+  #main-scroll-container{width:100%;max-width:960px;margin:auto;padding:32px}
+  #app-shell>nav{right:auto;top:0;width:220px;display:flex;flex-direction:column;gap:8px;padding:28px 14px;border:0}
+  #app-shell>nav button{flex-direction:row;gap:12px;padding:12px}
+  .lbox{width:860px;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -20px #14532d55}
+  .lside{display:grid;place-content:center;padding:40px;background:linear-gradient(135deg,#15803d,#22c55e);color:#fff}
+  .lpanel{padding:36px}
+  .sheet{align-items:center}.sheet>div{border-radius:24px}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important}}
+@media print{#login,.sheet{display:none!important}}

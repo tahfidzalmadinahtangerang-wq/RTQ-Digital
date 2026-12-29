@@ -1,2 +1,2 @@
 # RTQ-Digital
-RTQ Digita;
+RTQ Digital
